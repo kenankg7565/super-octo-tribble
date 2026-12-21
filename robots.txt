@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /config.php
+Disallow: /config.example.php
+
+Sitemap: https://erkanlarturizm.com/sitemap.xml
